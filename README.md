@@ -1,6 +1,7 @@
 # Sumit Gupta — Portfolio
 
-**Live:** [your-domain.example](https://your-domain.example)
+**Live:** [sumit-portfolio-three-chi.vercel.app](https://sumit-portfolio-three-chi.vercel.app/)  
+**GitHub:** [SumitGupta9752/Portfilo-sumit](https://github.com/SumitGupta9752/Portfilo-sumit)
 
 A polished personal portfolio for **Sumit Gupta**, a Computer Science student and developer building practical web and mobile products. The experience is dark, cinematic, and animated, with a strong focus on clear storytelling and product work.
 
